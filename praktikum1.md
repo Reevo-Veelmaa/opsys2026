@@ -56,6 +56,3 @@ Aktiveerimine õnnestus. Kontrollisin tulemust käsuga `slmgr -dlv`: väljaanne 
 
 ![Windowsi aktiveerimise tõend](windows-aktiveerimine.png)
 
-## Juhend
-
-[Tartu Ülikooli operatsioonisüsteemide aine esimene praktikum](https://courses.cs.ut.ee/2026/os/fall/Main/Praktikum1)
