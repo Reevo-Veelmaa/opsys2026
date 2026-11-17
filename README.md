@@ -5,3 +5,4 @@ Tere tulemast! Siin hoian oma operatsioonisüsteemide aine praktikumiaruandeid j
 Autor: Reevo Veelmaa
 
 - [Praktikum 1 – virtualiseerimine ja Windowsi paigaldamine](praktikum1.md)
+- [Praktikum 9 – teenused ja optimeerimine](praktikum9.md)
