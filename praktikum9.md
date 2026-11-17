@@ -52,6 +52,8 @@ Eemaldasin Microsoft.BingWeather rakenduse, sest ilmateadet selles õppetöö VM
 
 Uuendasin Ubuntu 26.04.1 versioonile 26.10. Tavaline `do-release-upgrade` uut versiooni ei leidnud, seega vahetasin juhendi järgi APT allikates `resolute` koodnime `stonking` vastu ja kasutasin `apt full-upgrade`. Pärast taaskäivitust töötab kernel `7.3.0-10-generic`.
 
+Paigaldasin Ubuntu hoidlast VirtualBoxi külalistööriistad 7.2.20. Akna suuruse muutmine ja lõikelauaga kopeerimine mõlemas suunas töötavad.
+
 ![Ubuntu 26.10 ja uus kernel](pildid/praktikum9/9-8-ubuntu2610.png)
 
 [Praktikumi juhend](https://courses.cs.ut.ee/2026/os/fall/Main/Praktikum9)
