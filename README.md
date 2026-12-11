@@ -7,3 +7,7 @@ Autor: Reevo Veelmaa
 - [Praktikum 1 – virtualiseerimine ja Windowsi paigaldamine](praktikum1.md)
 - [Praktikum 8 – RAID ja varundamine](praktikum8.md)
 - [Praktikum 9 – teenused ja optimeerimine](praktikum9.md)
+
+- [Praktikum 11 – võrgulabor](praktikum11.md)
+- [Praktikum 13 – Linuxi skriptid](praktikum13.md)
+- [Praktikum 14 – PowerShell](praktikum14.md)
